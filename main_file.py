@@ -87,7 +87,7 @@ def ai_answer():
         
             response = client.chat.completions.create(
                         model=model,
-                        messages=[{"role": "user", "content": question}, {"role": "user", "content": question},
+                        messages=[{"role": "user", "content": question},
                                 {"role": "system", "content": system_conditions}]
             )
         
