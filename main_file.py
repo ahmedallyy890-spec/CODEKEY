@@ -475,6 +475,7 @@ def ai_answer():
 
     client = Groq(api_key=api_key)
     model = "openai/gpt-oss-20b"
+
     
     system_conditions = (f"This question from CODEKEY App ! 🍪"
     
@@ -486,8 +487,12 @@ def ai_answer():
                         
                     f"IMPORTANT ROLE: if teh question doesn't realte to this data, don't answer and "
                     f"send a warning message.")
+
     
-    if not api_key:
+    if not question:
+        return
+    
+    elif not api_key:
                 
         st.error("Please enter the API Key.")
     
