@@ -61,9 +61,9 @@ def ai_answer():
     system_conditions = (f"This question from CODEKEY App ! 🍪"
     
                     f"This is question in {program_lang} lang "
-                        
+                    f"in {topic} topic "
                     f"in {ide} enviroment "
-                        
+                    f"with {details_level.lower()} details level "
                     f"and the user's level is {academic_level.lower()}.\n"
                         
                     f"IMPORTANT ROLE: if teh question doesn't relate to this data, don't answer and "
