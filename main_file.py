@@ -468,7 +468,7 @@ def generate_content():
             language="cpp"
         )
 
-        st.link_button(label="Crach course in C++", url="https://www.w3schools.com/cpp/cpp_intro.asp")
+        st.link_button(label="Crash course in C++", url="https://www.w3schools.com/cpp/cpp_intro.asp")
 
 
 def ai_answer():
@@ -485,7 +485,7 @@ def ai_answer():
                         
                     f"and the user's level is {academic_level.lower()}.\n"
                         
-                    f"IMPORTANT ROLE: if teh question doesn't realte to this data, don't answer and "
+                    f"IMPORTANT ROLE: if teh question doesn't relate to this data, don't answer and "
                     f"send a warning message.")
 
     
