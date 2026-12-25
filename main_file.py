@@ -37,7 +37,7 @@ with page_sidebar:
     ide = st.selectbox(label="Enter your coding enviroment 📝:",
                         options=IDEs)
 
-    api_key = st.text_input(label="Enter your Groq API Key 🔑:", placeholder="gsk.....")
+    api_key = st.text_input(label="Enter your Groq API Key 🔑:", placeholder="gsk.....", type="password")
 
 
 st.title("CODEKEY 🍪")
