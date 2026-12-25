@@ -1,5 +1,4 @@
 import streamlit as st
-from main_file import *
 
 py_code1 = """
 print("hello world")
